@@ -27,7 +27,6 @@ export class AudioMixer {
   private _cableDeviceId = ''
   private _micVolume = 1.0
   private _generation = 0
-  private _usedNativeSinkId = false
 
   // ── Lifecycle ────────────────────────────────────────────────────────────────
 

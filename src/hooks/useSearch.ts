@@ -1,5 +1,4 @@
 import { useCallback, useRef } from 'react'
-import { useQuery } from '@tanstack/react-query'
 import { searchSounds } from '../services/scraper/MyinstantsScraper'
 import { useSearchStore } from '../store/searchStore'
 import { debounce } from '../utils/debounce'

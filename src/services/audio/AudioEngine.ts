@@ -60,10 +60,10 @@ class AudioEngine {
           }
         }
       },
-      onloaderror: (id, err) => {
+      onloaderror: (_id, err) => {
         console.error('[AudioEngine] Howl LOAD ERROR:', sound.id, err)
       },
-      onplayerror: (id, err) => {
+      onplayerror: (_id, err) => {
         console.error('[AudioEngine] Howl PLAY ERROR:', sound.id, err)
         // Auto-resume context if it was blocked
         if (err === 'decoding' || (Howler as any).ctx?.state === 'suspended') {

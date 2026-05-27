@@ -24,7 +24,6 @@ import {
   Settings,
   Download
 } from 'lucide-react'
-import { audioMixer } from '../services/audio/AudioMixer'
 import { invoke } from '@tauri-apps/api/core'
 import { toast } from 'sonner'
 import { create } from 'zustand'
@@ -47,7 +46,7 @@ interface UploadsStore {
 
 const useUploadsStore = create<UploadsStore>()(
   persist(
-    (set) => ({
+    (_set) => ({
       uploads: [],
     }),
     { name: 'sounddock-uploads' }

@@ -38,7 +38,7 @@ export const useSoundsStore = create<SoundsStore>()(
           const data = { ...value }
           // Convert Map to array for JSON storage
           if (data.state && data.state.allSounds) {
-            data.state.allSounds = Array.from((data.state.allSounds as Map<string, Sound>).entries())
+            ;(data.state as any).allSounds = Array.from((data.state.allSounds as Map<string, Sound>).entries())
           }
           localStorage.setItem(name, JSON.stringify(data))
         },

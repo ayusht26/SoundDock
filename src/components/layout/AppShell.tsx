@@ -12,10 +12,11 @@ import { SettingsPage } from '../../pages/SettingsPage'
 import { UploadsPage } from '../../pages/UploadsPage'
 import { SoundGrid } from '../soundboard/SoundGrid'
 
-const pageMap = {
+const pageMap: Record<string, React.ComponentType> = {
   trending: TrendingPage,
   favorites: FavoritesPage,
   recent: RecentPage,
+  // downloads: DownloadsPage,
   uploads: UploadsPage,
   settings: SettingsPage,
 }

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from 'react'
-import { Search, Mic, Volume2, X, ChevronDown, Volume } from 'lucide-react'
+import { Search, Mic, Volume2, X, ChevronDown } from 'lucide-react'
 import { useSearch } from '../../hooks/useSearch'
 import { useUIStore } from '../../store/uiStore'
 import { useSettingsStore } from '../../store/settingsStore'
